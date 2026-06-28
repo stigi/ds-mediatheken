@@ -5,7 +5,7 @@ mkdir ./build
 
 cd ./build
 
-tar -C ../src -cvf mediathek .
-gzip --suffix=.host mediathek
+tar -C ../src -cvf mediathekfork .
+gzip --suffix=.host mediathekfork
 
 cd ..

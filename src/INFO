@@ -1,7 +1,7 @@
 {
-    "name": "mediathek",
+    "name": "mediathekfork",
     "hostprefix": "zdf.de,3sat.de,ardmediathek.de,arte.tv,kika.de,br.de",
-    "displayname": "ÖR Mediatheken",
+    "displayname": "ÖR Mediatheken (Fork)",
     "version": "0.7.0",
     "authentication": "no",
     "module": "SynoFileHostingMediathek.php",
